@@ -9,9 +9,12 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "dependencies": {
+    "@langchain/core": "^0.3.78",
     "@langchain/groq": "^0.2.4",
-    "express": "^5.1.0"
+    "@langchain/langgraph": "^0.4.9",
+    "express": "^5.1.0",
+    "zod": "^3.25.76"
   }
 }
